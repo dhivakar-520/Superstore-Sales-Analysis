@@ -90,3 +90,14 @@ This project analyzes Superstore retail sales data to understand sales performan
 **Dhivakar B**
 
 Data Analytics | Python | SQL | Excel | Power BI
+
+## Dashboard Screenshots
+
+### 1. Sales Overview Dashboard
+
+![Sales Overview](Sales_Overview.png)
+
+### 2. Detailed Sales Analysis Dashboard
+
+![Detailed Sales Analysis](Detailed_Sales_Analysis.png)
+
